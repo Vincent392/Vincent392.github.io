@@ -5,26 +5,87 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>w2kbreaker's Website</title>
     <link rel="icon" href="https://w2kbreaker.net/misc/85366.png" type="image/x-icon">
-    <link rel="stylesheet" href="../css/holo-hc-dark-widgets.css">
-    <link rel="stylesheet" href="../css/holo-hc-dark-elements.css">
-    <link rel="stylesheet" href="../css/holo-base-elements.css">
-    <link rel="stylesheet" href="../css/holo-base-widgets.css">
+    <link rel="stylesheet" href="../../css/holo-hc-dark-widgets.css">
+    <link rel="stylesheet" href="../../css/holo-hc-dark-elements.css">
+    <link rel="stylesheet" href="../../css/holo-base-elements.css">
+    <link rel="stylesheet" href="../../css/holo-base-widgets.css">
 	
 	<!-- embed preview -->
     <meta name="w2kbreaker.net" content="Dumb things exist here. (Blog Post DD-MM-YYYY)">
     <meta property="og:site_name" content="w2kbreaker.net">
-    <meta property="og:title" content="Post Title">
-    <meta property="og:description" content="first few lines">
-    <meta property="og:image" content="https://w2kbreaker.net/misc/85366.png">
+    <meta property="og:title" content="So turns out Windows 2000 is modular in a sense, and I am not surprised that it is somewhat modular. Context So, as the title suggested (no I do not apologize for the shit in it as Breaking the living crap out of Windows 2000 due to modding it would just not work">
+    <meta property="og:image" content="https://w2kbreaker.net/blog/041225/1.png">
   </head>
   <body>
     <main>		
         <header class="holo-actionBar"><button class="holo-title holo-up" onclick="window.history.back();"></button><button disabled>w2kbreaker's website | Blog</button></header>
-      	<h1>Post title</h1>
-        <h3>Published: DD/MM/YYYY</h3>
-        <p>Some sample text!</p>
-        <img src="sample.png" width="400" height="300">
-        <small><p>Alt text baby!</p></small>
+      	<h1>Breaking the living shit out of Windows 2000 due to modding it</h1>
+        <h3>Published: 04/12/2025</h3>
+        
+        <h3>So turns out Windows 2000 is modular in a sense, and I am not surprised that it is somewhat modular.</h3>
+
+        <h3>Context</h3> 
+        <p>So, as the title suggested (no I do not apologize for the "shit" in it as "Breaking the living crap out of Windows 2000 due to modding it" would just not work, and there are more swears in this so click off now if you don't wanna see 'em), I was modding Windows 2000 for a project of mine... so of course I was treating it as if it was Linux or something similar.</p>
+
+        <p>And turns out, yes, you can fuck with Windows 2000 quite a bit and it'll still work, in fact I decided to tear it down to the bare minimal to run.</p>
+
+        <h3>How W2K is Modular... sort of.</h3>
+        <p>I know you're probably yelling into your screens, "Vincent or Violette or whatever your fucking name is! HOW IS WINDOWS 2000 MODULAR!?!?!??!" and to answer that is quite simple.</p>
+
+        <p>NTOSKRNL along with a few other files are the only ones needed for Windows 2000 to boot, no, seriously. So I started tearing it to the bare minimal requirements, then turns out some guys presumably from Russia already made Windows 2000 50MB in size.
+
+        <p>So I quickly installed that and I can tell you right now, you only need 1,061 (probably closer to 1,040) or so files to boot Windows 2000 and get to a login screen.
+
+        <h3>Proving this via trying to change the login screen</h3>
+        <p>So, besides changing the boot screen as I had already done that in my spare time, I changed the msgina.dll file to be Whistler Build 2419's annddd</p>
+
+        <p>Windows 2000 did not like that</p>
+
+        <img src="1.png" width="500" height="300">
+        <small><p>Windows 2000 did not like that</p></small>
+        <p>So turns out *no* you can't drag and drop random DLLs without their dependencies and expect them to work.</p>
+
+        <p>Thank Virtual Box and Snapshots, because we can boot again!</p>
+        <img src="2.png" width="500" height="300">
+
+        <p>So, lets add in Windows Whistler Build 2419's Login Screen properly, so, not discouraged I went ahead, copied the files I could and pulled out THIS bastard</p>
+
+        <img src="3.png" width="500" height="300">
+        <small><p>The Windows 2000 Recovery Console</p></small>
+        <p>The Windows 2000 recovery console, a command line OS thing that was designed for IT specialists to fix broken Windows 2000 copies, but here, we're gonna use it to break Windows 2000! </p>
+
+        <p>So with a quick "copy winlogon.exe C:\WINNT\System32\" and we arrive at... the VM randomly shutting down... weird, well nothing a quick snapshot restore can't fix. Then did the same and copied over shell32.dll and... same.. thing?... so I did it again, making sure to include msgina.dll and logonui.exe.</p>
+
+        <img src="4.png" width="500" height="300">
+        <small><p>huh</p></small>
+
+        <p>This weird ass glitch happened with no reason after I typed "exit" to reboot, unrelated but weird.</p>
+
+        <p>Then the VM closes again once it's at the desktop, so I guess we can't change the logon UI.</p>
+
+        <p>So I took a break and lost my shit when Muse announced that they're doing their 10th album but that's a story for another time, Matt, if for some reason you're reading this, please don't let it be shit.  (Update: 30/11/2026 MY WISH CAME TRUE IT WAS PEAK)</p>
+
+        <p>Anyways I then came back the following day and went "okay, let's try modifying MSGINA.DLL to contain Whistler graphics."</p>
+
+        <p>So, I opened the VM, copied MSGINA to the desktop, opened resource hacker, extracted the assets out of Windows Whistler's MSGINA replaced the 2000 branding with Whistler, fought it a bit, used the recovery console before low and behold...</p>
+
+        <img src="5.png" width="500" height="300">
+        <small><p>MSGINA.DLL with whistler assets in</p><small>
+
+        <img src="6.png" width="500" height="300">
+        <small><p>Turns out copying it to dllcache did not work, however if you deleted it, yes that folder would work</p></small>
+
+        <img src="6.png" width="500" height="300">
+        <small><p>Perfection</p></small>
+
+        <p>Windows 2000 with the Whistler branding, Windows modding perfection at it's finest if you ask me even though half of modifying Windows is changing branding to something else.</p>
+
+        <h3>End Notes</h3>
+        <p>All in all, breaking Windows 2000 to see if it was modular was fun, because generally speaking:</p>
+
+        <p>Old technology + fucking around with it = FUN</p>
+
+        <p>Now, if you don't mind me, I'll be playing bass and modding Windows 2000 while lurking on betaarchive.com as W2KBreaker, so I'll see ye lot there probably</p>
    </main>
   </body>
 </html>

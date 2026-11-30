@@ -11,9 +11,9 @@
     <link rel="stylesheet" href="../../css/holo-base-widgets.css">
 	
 	<!-- embed preview -->
-    <meta name="w2kbreaker.net" content="Dumb things exist here. (Blog Post DD-MM-YYYY)">
+    <meta name="w2kbreaker.net" content="Dumb things exist here. (Blog Post 30-11-2026)">
     <meta property="og:site_name" content="w2kbreaker.net">
-    <meta property="og:title" content="Post Title">
+    <meta property="og:title" content="Proofing the impossible: Windows Blackcomb got Compiled (Please note that this blog post was initally written back on 05/02/2026 but remained in a drafted state until now, some edits have been made since the inital first draft.)">
     <meta property="og:description" content="first few lines">
     <meta property="og:image" content="https://w2kbreaker.net/blog/031126/1.png">
   </head>
@@ -30,18 +30,25 @@
         <h3>Glass, Whitecomb & Server 03 Src</h3>
         <p>So, back in January, I decided to start work on the successor of my Windows XP Mod, Windows Glass. I initially named it Glass+1, but it soon became Windows Whitecomb as a nod to how Glass is meant to be a stop-gap like release while Whitecomb is meant to be a major release, like Longhorn and Blackcomb initially.
         
-        <p>Anyways, I modified the Windows Server 2003 (leaked) codebase and created a few compiles of Whitecomb, 3790, 3793 (also has a panther deployment) and 3795, I then decided to reset development (due to issues with the Server 03 RTM codebase and binaries) of Whitecomb, I think the screenshot below explains enough on why.</p>
+        <p>Anyways, I modified the Windows Server 2003 (leaked) codebase and created a few compiles of Whitecomb, 3790, 3793 (also has a panther deployment) and 3795, I then decided to reset development (due to issues with the Server 03 RTM codebase and binaries) of Whitecomb, I think the screenshot below explains enough on why (it now resides on a Server 2003 SP2 + One-Core base).</p>
         <img src="1.png" width="400" height="300">
-        <small><p>A dirty compile of 3795, it doesn't say it is since I didn't do a clean compile. Build string for those curious: 3795.x86fre.Whitecomb-dev.260131-0159</p></small>
+        <small><p>A dirty compile of 3795, it doesn't say it is since I didn't do a clean compile. Build string for those curious: 3795.x86fre.Whitecomb-dev.260131-0159. This is the only image I have, no higher resolution available, sorry.</p></small>
 
         <p>In this time, I joined the OpenXP discord, to see what people were doing with the leaked code.</p>
         <p>It was February 4th when I found the proof of Blackcomb being compiled due to ONE single comment in the source code of Server 2003.</p>
         
-        <h3>"Blackcomb in compatibility mode"</h3>
+        <h3>"Blackcomb in compatible mode"</h3>
         <p>That's the comment, Blackcomb in Compatibility Mode, that's what made say "Blackcomb got compiled" because it's a no brainer.</p>
         
         <p>In fact here's the comment itself if you seriously don't believe me.</p>
-        <img src="2.png" width="400" height="300">
+        <img src="2.png" width="400" height="50">
+
+        <p>Now, what does this mean? Well, we don't know for sure, but it is at the very least a strong indicator that Blackcomb got compiled at one stage between 2001 and 2003 and that possibly some of it's changes got merged into Server 2003 RTM.</p>
+        
+        <p>I should add that this could easily be a load of bullshit, but it wouldn't make sense in that case to say "Blackcomb in compatible mode" in a source code comment, even saying for review.</p>
+
+        <p>Now what would the build string be? maybe something like 7.0.lab01.020402‐1402, but who knows really. Blackcomb was in Development until 2007 under Vienna before being scrapped and being replaced with Windows Codename "7", which became Windows 7 if it wasn't obvious enough.</p>
+        <p>Until a build or executable from Blackcomb leaks (if ever), we'll have to take this all with a grain of salt.</p>
    </main>
   </body>
 </html>
