@@ -1,0 +1,10 @@
+html {
+    overflow-y: auto !important;
+    height: auto;
+}
+
+body {
+    overflow-y: auto !important;
+    height: auto;
+    min-height: 100vh;
+}
