@@ -42,22 +42,22 @@
 
         <p>Windows 2000 did not like that</p>
 
-        <img src="1.png" width="500" height="300">
+        <img src="1.png" width="400" height="200">
         <small><p>Windows 2000 did not like that</p></small>
         <p>So turns out *no* you can't drag and drop random DLLs without their dependencies and expect them to work.</p>
 
         <p>Thank Virtual Box and Snapshots, because we can boot again!</p>
-        <img src="2.png" width="500" height="300">
+        <img src="2.png" width="400" height="200">
 
         <p>So, lets add in Windows Whistler Build 2419's Login Screen properly, so, not discouraged I went ahead, copied the files I could and pulled out THIS bastard</p>
 
-        <img src="3.png" width="500" height="300">
+        <img src="3.png" width="400" height="200">
         <small><p>The Windows 2000 Recovery Console</p></small>
         <p>The Windows 2000 recovery console, a command line OS thing that was designed for IT specialists to fix broken Windows 2000 copies, but here, we're gonna use it to break Windows 2000! </p>
 
         <p>So with a quick "copy winlogon.exe C:\WINNT\System32\" and we arrive at... the VM randomly shutting down... weird, well nothing a quick snapshot restore can't fix. Then did the same and copied over shell32.dll and... same.. thing?... so I did it again, making sure to include msgina.dll and logonui.exe.</p>
 
-        <img src="4.png" width="500" height="300">
+        <img src="4.png" width="400" height="200">
         <small><p>huh</p></small>
 
         <p>This weird ass glitch happened with no reason after I typed "exit" to reboot, unrelated but weird.</p>
@@ -70,13 +70,13 @@
 
         <p>So, I opened the VM, copied MSGINA to the desktop, opened resource hacker, extracted the assets out of Windows Whistler's MSGINA replaced the 2000 branding with Whistler, fought it a bit, used the recovery console before low and behold...</p>
 
-        <img src="5.png" width="500" height="300">
+        <img src="5.png" width="400" height="200">
         <small><p>MSGINA.DLL with whistler assets in</p><small>
 
-        <img src="6.png" width="500" height="300">
+        <img src="6.png" width="400" height="200">
         <small><p>Turns out copying it to dllcache did not work, however if you deleted it, yes that folder would work</p></small>
 
-        <img src="6.png" width="500" height="300">
+        <img src="6.png" width="400" height="200">
         <small><p>Perfection</p></small>
 
         <p>Windows 2000 with the Whistler branding, Windows modding perfection at it's finest if you ask me even though half of modifying Windows is changing branding to something else.</p>
