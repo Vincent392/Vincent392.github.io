@@ -1,8 +1,4 @@
-# Vincent392.github.io
-2nd website after 'plural
+# w2kbreaker.net
+Third revision of my personal website
 
-uses win7 css 
-
-~~works in IE11 Suprisingly~~
-update: Fri 18 August 2023
-nope I'm making IE users download a new browser if they haven't
+Uses [Android Honeycomb Holo Dark](https://github.com/zmyaro/holo-web) CSS theme
